@@ -19,7 +19,7 @@ dependencies = [
     "sqlalchemy==2.1.9",
     "sqlmodel==0.0.50",
     "toml==0.10.2",
-    "uvicorn[standard]==0.54.0",
+    "uvicorn[standard]==0.55.0",
     "gpiozero==2.0.1.post3",
     "pigpio==1.78",
     "RPi.GPIO==0.7.1 ; sys_platform == 'linux'",
