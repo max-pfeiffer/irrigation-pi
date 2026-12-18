@@ -17,7 +17,7 @@ dependencies = [
     "pydantic-settings==2.16.4",
     "semver==3.2.2",
     "sqlalchemy==2.1.10",
-    "sqlmodel==0.0.50",
+    "sqlmodel==0.0.51",
     "toml==0.10.2",
     "uvicorn[standard]==0.56.0",
     "gpiozero==2.0.1.post3",
